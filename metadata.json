@@ -1,0 +1,7 @@
+{
+  "name": "LiaoMate - 恋爱助手",
+  "description": "一款移动端优先的恋爱社交助手，提供幽默的开场白、高情商回复建议以及AI情感教练陪练功能。帮助用户提升社交自信与技巧。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
